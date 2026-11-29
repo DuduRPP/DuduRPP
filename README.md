@@ -14,9 +14,15 @@
       </p>
       <!-- Replace the sample contact links with your public links. -->
       <p>
-        <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-355675" alt="LinkedIn" /></a>
-        <a href="mailto:eduardo@example.com"><img src="https://img.shields.io/badge/Email-384A45" alt="Email" /></a>
-        <a href="https://example.com/"><img src="https://img.shields.io/badge/Portfolio-5C466F" alt="Portfolio" /></a>
+        <a href="https://www.linkedin.com/">
+          <img height="22" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-355675.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHJ4PSIxLjYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0LjI1IiBjeT0iNC4yIiByPSIxLjEiIGZpbGw9IiMzNTU2NzUiLz48cGF0aCBmaWxsPSIjMzU1Njc1IiBkPSJNMy4yNSA2aDJ2Ni44aC0yek02Ljc1IDZoMnYuOWMuNS0uNyAxLjMtMSAyLjEtMSAxLjU1IDAgMi40IDEgMi40IDIuOHY0LjFoLTJWOWMwLS45LS4zLTEuNC0xLjEtMS40LS44NSAwLTEuNC42LTEuNCAxLjV2My43aC0yeiIvPjwvc3ZnPg%3D%3D" />
+        </a>
+        <a href="mailto:eduardo@example.com">
+          <img height="22" alt="Email" src="https://img.shields.io/badge/Email-384A45.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjEuNSIgeT0iMyIgd2lkdGg9IjEzIiBoZWlnaHQ9IjEwIiByeD0iMS40Ii8%2BPHBhdGggZD0ibTIgNCA2IDQuNUwxNCA0Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
+        </a>
+        <a href="https://example.com/">
+          <img height="22" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5C466F.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik01LjUgNC41IDIgOGwzLjUgMy41bTUtN0wxNCA4bC0zLjUgMy41TTkuMSAzLjVsLTIuMiA5Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
+        </a>
       </p>
       <p><sub>Layout preview with sample bio, links, and badges.</sub></p>
       <h2>About me</h2>
@@ -32,8 +38,8 @@
         <li><a href="https://github.com/DuduRPP/StickerSmash">StickerSmash</a> · A React Native app for putting stickers on photos.</li>
         <li><a href="https://github.com/DuduRPP/StockAgreggator">Stock aggregator</a> · A Spring backend for stock data.</li>
       </ul>
-      <h2>AWS certifications</h2>
-      <!-- These are AWS badge examples. Use your public Credly badge links when ready. -->
+      <h2>Certifications</h2>
+      <!-- Replace the sample badges with your issuer's public credential links. -->
       <p>
         <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner"><img alt="Sample AWS Certified Cloud Practitioner badge" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="84" /></a>
         <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-developer-associate"><img alt="Sample AWS Certified Developer – Associate badge" src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="84" /></a>
@@ -48,6 +54,11 @@
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=DuduRPP&amp;layout=compact&amp;langs_count=5&amp;hide_title=true&amp;hide_border=true&amp;card_width=260&amp;bg_color=00000000&amp;text_color=E7DFEA" />
         <img width="250" alt="Most-used languages across my public GitHub repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=DuduRPP&amp;layout=compact&amp;langs_count=5&amp;hide_title=true&amp;hide_border=true&amp;card_width=260&amp;bg_color=00000000&amp;text_color=413646" />
+      </picture>
+      <h2>GitHub activity</h2>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=DuduRPP&amp;show_icons=true&amp;hide_title=true&amp;hide_rank=true&amp;hide_border=true&amp;hide=issues%2Ccontribs&amp;card_width=270&amp;line_height=22&amp;disable_animations=true&amp;bg_color=00000000&amp;text_color=E7DFEA&amp;icon_color=D5B7ED" />
+        <img width="250" alt="GitHub activity counts for stars earned, commits over the past year, and pull requests." src="https://github-stats-extended.vercel.app/api?username=DuduRPP&amp;show_icons=true&amp;hide_title=true&amp;hide_rank=true&amp;hide_border=true&amp;hide=issues%2Ccontribs&amp;card_width=270&amp;line_height=22&amp;disable_animations=true&amp;bg_color=00000000&amp;text_color=413646&amp;icon_color=705088" />
       </picture>
       <p><a href="https://github.com/DuduRPP?tab=repositories">Browse my repos</a></p>
     </td>
