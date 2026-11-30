@@ -24,7 +24,7 @@
           <img height="22" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5C466F.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik01LjUgNC41IDIgOGwzLjUgMy41bTUtN0wxNCA4bC0zLjUgMy41TTkuMSAzLjVsLTIuMiA5Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
         </a>
       </p>
-      <p><sub>Layout preview with sample bio, links, and badges.</sub></p>
+      <p><sub>Layout preview with sample bio and contact links.</sub></p>
       <h2>About me</h2>
       <ul>
         <li>💼 <strong>Work</strong> · I build backend services at Example Studio.</li>
@@ -39,10 +39,9 @@
         <li><a href="https://github.com/DuduRPP/StockAgreggator">Stock aggregator</a> · A Spring backend for stock data.</li>
       </ul>
       <h2>Certifications</h2>
-      <!-- Replace the sample badges with your issuer's public credential links. -->
       <p>
-        <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner"><img alt="Sample AWS Certified Cloud Practitioner badge" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="84" /></a>
-        <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-developer-associate"><img alt="Sample AWS Certified Developer – Associate badge" src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="84" /></a>
+        <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner"><img alt="AWS Certified Cloud Practitioner badge" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="84" /></a>
+        <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-ai-practitioner"><img alt="AWS Certified AI Practitioner badge" src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="84" /></a>
       </p>
     </td>
     <td width="42%" align="center" valign="top">
