@@ -55,6 +55,11 @@
         <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=DuduRPP&amp;layout=compact&amp;langs_count=5&amp;hide_title=true&amp;hide_border=true&amp;card_width=260&amp;bg_color=00000000&amp;text_color=E7DFEA" />
         <img width="250" alt="Most-used languages across my public GitHub repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=DuduRPP&amp;layout=compact&amp;langs_count=5&amp;hide_title=true&amp;hide_border=true&amp;card_width=260&amp;bg_color=00000000&amp;text_color=413646" />
       </picture>
+      <h2>GitHub activity</h2>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=DuduRPP&amp;show_icons=true&amp;hide_title=true&amp;hide_rank=true&amp;hide_border=true&amp;hide=stars%2Ccontribs&amp;card_width=270&amp;line_height=22&amp;disable_animations=true&amp;bg_color=00000000&amp;text_color=E7DFEA&amp;icon_color=D5B7ED" />
+        <img width="250" alt="GitHub activity counts for commits over the past year, pull requests, and issues." src="https://github-stats-extended.vercel.app/api?username=DuduRPP&amp;show_icons=true&amp;hide_title=true&amp;hide_rank=true&amp;hide_border=true&amp;hide=stars%2Ccontribs&amp;card_width=270&amp;line_height=22&amp;disable_animations=true&amp;bg_color=00000000&amp;text_color=413646&amp;icon_color=705088" />
+      </picture>
       <h2>GitHub streak</h2>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=DuduRPP&amp;hide_border=true&amp;hide_total_contributions=true&amp;card_width=260&amp;card_height=170&amp;background=00000000&amp;disable_animations=true&amp;stroke=43374B&amp;ring=D5B7ED&amp;fire=F4A782&amp;currStreakNum=E7DFEA&amp;currStreakLabel=D5B7ED&amp;sideNums=E7DFEA&amp;sideLabels=E7DFEA&amp;dates=BFB2C5" />
