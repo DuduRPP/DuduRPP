@@ -41,11 +41,6 @@
         <li><a href="https://github.com/DuduRPP/StickerSmash">StickerSmash</a> · A React Native app for putting stickers on photos.</li>
         <li><a href="https://github.com/DuduRPP/StockAgreggator">Stock aggregator</a> · A Spring backend for stock data.</li>
       </ul>
-      <h2>Certifications</h2>
-      <p>
-        <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner"><img alt="AWS Certified Cloud Practitioner badge" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="84" /></a>
-        <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-ai-practitioner"><img alt="AWS Certified AI Practitioner badge" src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="84" /></a>
-      </p>
     </td>
     <td width="50%" align="center" valign="top">
       <picture>
@@ -75,3 +70,9 @@
     </td>
   </tr>
 </table>
+
+<h2 align="center">Certifications</h2>
+<p align="center">
+  <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner"><img alt="AWS Certified Cloud Practitioner badge" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="84" /></a>
+  <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-ai-practitioner"><img alt="AWS Certified AI Practitioner badge" src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="84" /></a>
+</p>
