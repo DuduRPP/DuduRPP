@@ -9,6 +9,19 @@
   </picture>
 </h1>
 
+<!-- Replace the sample contact links with your public links. -->
+<p align="center">
+  <a href="https://www.linkedin.com/">
+    <img height="22" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-355675.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHJ4PSIxLjYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0LjI1IiBjeT0iNC4yIiByPSIxLjEiIGZpbGw9IiMzNTU2NzUiLz48cGF0aCBmaWxsPSIjMzU1Njc1IiBkPSJNMy4yNSA2aDJ2Ni44aC0yek02Ljc1IDZoMnYuOWMuNS0uNyAxLjMtMSAyLjEtMSAxLjU1IDAgMi40IDEgMi40IDIuOHY0LjFoLTJWOWMwLS45LS4zLTEuNC0xLjEtMS40LS44NSAwLTEuNC42LTEuNCAxLjV2My43aC0yeiIvPjwvc3ZnPg%3D%3D" />
+  </a>
+  <a href="mailto:eduardo@example.com">
+    <img height="22" alt="Email" src="https://img.shields.io/badge/Email-384A45.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjEuNSIgeT0iMyIgd2lkdGg9IjEzIiBoZWlnaHQ9IjEwIiByeD0iMS40Ii8%2BPHBhdGggZD0ibTIgNCA2IDQuNUwxNCA0Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
+  </a>
+  <a href="https://example.com/">
+    <img height="22" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5C466F.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik01LjUgNC41IDIgOGwzLjUgMy41bTUtN0wxNCA4bC0zLjUgMy41TTkuMSAzLjVsLTIuMiA5Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
+  </a>
+</p>
+
 ## About me
 
 <p>
@@ -25,20 +38,7 @@
 - 🎮 I’m into futsal, retro games, and anime.
 - 🍲 My favorite food is feijoada.
 
-<!-- Replace the sample contact links with your public links. -->
-<p>
-  <a href="https://www.linkedin.com/">
-    <img height="22" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-355675.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHJ4PSIxLjYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0LjI1IiBjeT0iNC4yIiByPSIxLjEiIGZpbGw9IiMzNTU2NzUiLz48cGF0aCBmaWxsPSIjMzU1Njc1IiBkPSJNMy4yNSA2aDJ2Ni44aC0yek02Ljc1IDZoMnYuOWMuNS0uNyAxLjMtMSAyLjEtMSAxLjU1IDAgMi40IDEgMi40IDIuOHY0LjFoLTJWOWMwLS45LS4zLTEuNC0xLjEtMS40LS44NSAwLTEuNC42LTEuNCAxLjV2My43aC0yeiIvPjwvc3ZnPg%3D%3D" />
-  </a>
-  <a href="mailto:eduardo@example.com">
-    <img height="22" alt="Email" src="https://img.shields.io/badge/Email-384A45.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjEuNSIgeT0iMyIgd2lkdGg9IjEzIiBoZWlnaHQ9IjEwIiByeD0iMS40Ii8%2BPHBhdGggZD0ibTIgNCA2IDQuNUwxNCA0Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
-  </a>
-  <a href="https://example.com/">
-    <img height="22" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5C466F.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik01LjUgNC41IDIgOGwzLjUgMy41bTUtN0wxNCA4bC0zLjUgMy41TTkuMSAzLjVsLTIuMiA5Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
-  </a>
-  <br />
-  <sub>Sample bio and contact links.</sub>
-</p>
+<sub>Sample bio and contact links.</sub>
 
 ## Certifications
 
