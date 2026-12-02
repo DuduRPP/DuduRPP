@@ -34,7 +34,7 @@
 - 🛠️ **Building now** · [Shamu](https://github.com/DuduRPP/shamu), a GitHub template that helps teams plan, build, and review features with Orca and coding agents.
 - 📚 **Learning** · Backend system design, AWS, and AI engineering.
 - 💡 **Want to learn** · Computer graphics, computer vision, and Chinese.
-- 🌏 **Languages** · Japanese (studying for JLPT N1) and Korean (beginner).
+- 🌏 **Languages** · Japanese (JLPT N1), English (fluent, FCE B2), Spanish (intermediate), and Korean (beginner).
 - 🎮 I watch anime, play games (especially JRPGs), and read mystery and detective novels.
 - 🍨 My favorite foods are lasagna and ice cream.
 
