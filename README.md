@@ -9,16 +9,15 @@
   </picture>
 </h1>
 
-<!-- Replace the sample contact links with your public links. -->
 <p align="center">
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/eduardorambauske/">
     <img height="22" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-355675.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48cmVjdCB4PSIxIiB5PSIxIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHJ4PSIxLjYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0LjI1IiBjeT0iNC4yIiByPSIxLjEiIGZpbGw9IiMzNTU2NzUiLz48cGF0aCBmaWxsPSIjMzU1Njc1IiBkPSJNMy4yNSA2aDJ2Ni44aC0yek02Ljc1IDZoMnYuOWMuNS0uNyAxLjMtMSAyLjEtMSAxLjU1IDAgMi40IDEgMi40IDIuOHY0LjFoLTJWOWMwLS45LS4zLTEuNC0xLjEtMS40LS44NSAwLTEuNC42LTEuNCAxLjV2My43aC0yeiIvPjwvc3ZnPg%3D%3D" />
   </a>
-  <a href="mailto:eduardo@example.com">
+  <a href="mailto:dudurpp1@gmail.com">
     <img height="22" alt="Email" src="https://img.shields.io/badge/Email-384A45.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjEuNSIgeT0iMyIgd2lkdGg9IjEzIiBoZWlnaHQ9IjEwIiByeD0iMS40Ii8%2BPHBhdGggZD0ibTIgNCA2IDQuNUwxNCA0Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
   </a>
-  <a href="https://example.com/">
-    <img height="22" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5C466F.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iMCAwIDE2IDE2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik01LjUgNC41IDIgOGwzLjUgMy41bTUtN0wxNCA4bC0zLjUgMy41TTkuMSAzLjVsLTIuMiA5Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
+  <a href="https://github.com/DuduRPP">
+    <img height="22" alt="GitHub" src="https://img.shields.io/badge/GitHub-5C466F.svg?logo=github&amp;logoColor=white" />
   </a>
 </p>
 
@@ -30,15 +29,14 @@
   <img src="https://flagcdn.com/w40/eu.png" width="20" height="13" alt="European Union flag" /> European passport · Open to relocation
 </p>
 
-- 💼 I build backend services at Example Studio.
-- 🎓 I study computer science at Example University.
-- 🛠️ **Building now** [Project]
-- 📚 **Learning** [Topic]
-- 💡 **Want to learn** [Topic]
-- 🎮 I’m into futsal, retro games, and anime.
-- 🍲 My favorite food is feijoada.
-
-<sub>Sample bio and contact links.</sub>
+- 💼 I’m a software engineering intern at SiDi (Samsung), developing a Chromium-based application in C++ and C#.
+- 🎓 I’m a Computer Engineering undergrad at Unicamp.
+- 🛠️ **Building now** · [Shamu](https://github.com/DuduRPP/shamu), a GitHub template that helps teams plan, build, and review features with Orca and coding agents.
+- 📚 **Learning** · Backend system design, AWS, and AI engineering.
+- 💡 **Want to learn** · Computer graphics, computer vision, and Chinese.
+- 🌏 **Languages** · Japanese (studying for JLPT N1) and Korean (beginner).
+- 🎮 I watch anime, play games (especially JRPGs), and read mystery and detective novels.
+- 🍨 My favorite foods are lasagna and ice cream.
 
 ## Certifications
 
