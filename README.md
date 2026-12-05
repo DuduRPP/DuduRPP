@@ -34,10 +34,15 @@
 - 💼 I’m a software engineering intern at SiDi (Samsung), developing a Chromium-based application in C++ and C#.
 - 🎓 I’m a Computer Engineering undergrad at Unicamp.
 
-### Projects
+### Building now
 
-- 🛠️ **Building now** · [Shamu](https://github.com/DuduRPP/shamu), a GitHub template that helps teams plan, build, and review features with Orca and coding agents.
-- 🎨 **Portfolio** · [RPPDev](https://github.com/DuduRPP/RPPDev), my developer portfolio.
+#### [Shamu](https://github.com/DuduRPP/shamu)
+
+A GitHub template for planning, building, and reviewing features with Orca and coding agents.
+
+#### [RPPDev](https://github.com/DuduRPP/RPPDev)
+
+My résumé site in English, Japanese, and Brazilian Portuguese, built with Astro for the AWS Cloud Resume Challenge.
 
 ### Learning
 
@@ -54,6 +59,7 @@
 
 ### Outside coding
 
+- 🌏 I enjoy learning languages.
 - 🎮 I watch anime, play games (especially JRPGs), and read mystery and detective novels.
 - 🍨 My favorite foods are lasagna and ice cream.
 
