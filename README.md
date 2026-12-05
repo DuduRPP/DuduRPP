@@ -42,7 +42,7 @@ A GitHub template for planning, building, and reviewing features with Orca and c
 
 #### [RPPDev](https://github.com/DuduRPP/RPPDev)
 
-My résumé site in English, Japanese, and Brazilian Portuguese, built with Astro for the AWS Cloud Resume Challenge.
+My portfolio site, built with Astro and React on a cloud-native AWS architecture.
 
 ### Learning
 
