@@ -29,12 +29,31 @@
   <img src="https://flagcdn.com/w40/eu.png" width="20" height="13" alt="European Union flag" /> European passport · Open to relocation
 </p>
 
+### Work and study
+
 - 💼 I’m a software engineering intern at SiDi (Samsung), developing a Chromium-based application in C++ and C#.
 - 🎓 I’m a Computer Engineering undergrad at Unicamp.
+
+### Projects
+
 - 🛠️ **Building now** · [Shamu](https://github.com/DuduRPP/shamu), a GitHub template that helps teams plan, build, and review features with Orca and coding agents.
+- 🎨 **Portfolio** · [RPPDev](https://github.com/DuduRPP/RPPDev), my developer portfolio.
+
+### Learning
+
 - 📚 **Learning** · Backend system design, AWS, and AI engineering.
 - 💡 **Want to learn** · Computer graphics, computer vision, and Chinese.
-- 🌏 **Languages** · Portuguese (native), Japanese (JLPT N1), English (fluent, FCE B2), Spanish (intermediate), and Korean (beginner).
+
+### Languages
+
+- 🇧🇷 **Portuguese** · Native
+- 🇯🇵 **Japanese** · JLPT N1
+- 🇬🇧 **English** · Fluent (FCE B2)
+- 🇪🇸 **Spanish** · Intermediate
+- 🇰🇷 **Korean** · Beginner
+
+### Outside coding
+
 - 🎮 I watch anime, play games (especially JRPGs), and read mystery and detective novels.
 - 🍨 My favorite foods are lasagna and ice cream.
 
