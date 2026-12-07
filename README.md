@@ -47,7 +47,7 @@ My portfolio site, built with Astro and React on a cloud-native AWS architecture
 ### Learning
 
 - 📚 **Learning** · Backend system design, AWS, and AI engineering.
-- 💡 **Want to learn** · Computer graphics, computer vision, and Chinese.
+- 💡 **Want to learn** · Computer graphics, computer vision, and 🇨🇳 Chinese.
 
 ### Languages
 
@@ -77,8 +77,8 @@ My portfolio site, built with Astro and React on a cloud-native AWS architecture
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=DuduRPP&amp;layout=compact&amp;langs_count=5&amp;hide_title=true&amp;hide_border=true&amp;card_width=260&amp;bg_color=00000000&amp;text_color=E7DFEA" />
-    <img width="212" align="top" alt="Most-used languages across my public GitHub repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=DuduRPP&amp;layout=compact&amp;langs_count=5&amp;hide_title=true&amp;hide_border=true&amp;card_width=260&amp;bg_color=00000000&amp;text_color=413646" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=DuduRPP&amp;hide=html,css,astro&amp;layout=compact&amp;langs_count=5&amp;hide_title=true&amp;hide_border=true&amp;card_width=260&amp;bg_color=00000000&amp;text_color=E7DFEA" />
+    <img width="212" align="top" alt="Most-used languages across my public GitHub repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=DuduRPP&amp;hide=html,css,astro&amp;layout=compact&amp;langs_count=5&amp;hide_title=true&amp;hide_border=true&amp;card_width=260&amp;bg_color=00000000&amp;text_color=413646" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=DuduRPP&amp;show_icons=true&amp;hide_title=true&amp;hide_rank=true&amp;hide_border=true&amp;hide=stars%2Ccontribs&amp;card_width=310&amp;line_height=22&amp;disable_animations=true&amp;bg_color=00000000&amp;text_color=E7DFEA&amp;icon_color=D5B7ED" />
