@@ -47,15 +47,15 @@ My portfolio site, built with Astro and React on a cloud-native AWS architecture
 ### Learning
 
 - 📚 **Learning** · Backend system design, AWS, and AI engineering.
-- 💡 **Want to learn** · Computer graphics, computer vision, and 🇨🇳 Chinese.
+- 💡 **Want to learn** · Computer graphics, computer vision, and Chinese.
 
 ### Languages
 
-- 🇧🇷 **Portuguese** · Native
-- 🇯🇵 **Japanese** · JLPT N1
-- 🇬🇧 **English** · Fluent (FCE B2)
-- 🇪🇸 **Spanish** · Intermediate
-- 🇰🇷 **Korean** · Beginner
+- <img src="https://flagcdn.com/w40/br.png" width="20" alt="" /> **Portuguese** · Native
+- <img src="https://flagcdn.com/w40/jp.png" width="20" alt="" /> **Japanese** · JLPT N1
+- <img src="https://flagcdn.com/w40/gb.png" width="20" alt="" /> **English** · Fluent (FCE B2)
+- <img src="https://flagcdn.com/w40/es.png" width="20" alt="" /> **Spanish** · Intermediate
+- <img src="https://flagcdn.com/w40/kr.png" width="20" alt="" /> **Korean** · Beginner
 
 ### Outside coding
 
